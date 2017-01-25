@@ -1,18 +1,19 @@
 # Simple Objects
 * Immutable.
 * Not live.
-* Example: String, Integer, and IP Address.
+* Examples: String, Integer, and IP Address.
 
 # Complex Objects
 * Immutable
 * Not live.
-* Example: Role, User, and Dataset.
+* Examples: Role, User, and Dataset.
 
 # Collection Objects
 * Mutable.
 * Live.
 * No caching.
 * Modifications and retrieval results in server communication.
+* Examples: Roles, Users, and Datasets.
 
 # Server Object
 * Immutable.
