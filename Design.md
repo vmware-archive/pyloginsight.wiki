@@ -17,6 +17,7 @@
 * No caching.
 * Modifications and retrieval results in server communication.
 * The thing that you send to the server is the same class as the thing that you get from the server.
+* Responsible for serialization of things sent to and returned from the server.
 * Examples: Roles, Users, and Datasets.
 
 # Server Object
