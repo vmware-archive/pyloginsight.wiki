@@ -6,6 +6,7 @@
 # Complex Objects
 * Immutable
 * Not live.
+* A named tuple of simple objects.
 * Examples: Role, User, and Dataset.
 
 # Collection Objects
