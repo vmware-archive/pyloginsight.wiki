@@ -27,3 +27,10 @@ The classes declared in the pyloginsight does not directly map to the Log Insigh
 * Live.
 * Only immutable object type that has attributes that are mutable (Collections).
 * The term "server" can change in the future depending on how we want to logically organize the objects.
+
+# Next Steps
+1. Implement a namedtuple function where defaults can be specified.
+2. Correct the API documentation for `roles` resource.
+3. Declare a `Role` class using the function from step 2.
+4. Implement a `Roles` class using `ServiceDictMixin`, `AppendableServerDictMixin`, and `ServerAddressableObject` and implement `append`, `__getitem__`, and `__setitem__` methods that accept or return `Role` (from step 3) objects.
+5. Repeat steps 2-3 for any API resources that we want to represent in pyloginsight. 
