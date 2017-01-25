@@ -18,4 +18,4 @@
 # Server Object
 * Immutable.
 * Live.
-* Bag of properties.
+* Only immutable object type that has attributes that are mutable (Collections).
