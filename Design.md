@@ -1,3 +1,5 @@
+The classes declared in the pyloginsight does not directly map to the Log Insight API, but strives to be a pythonic represenation of the objects on the Log Insight server.  The library tries to align with users intents.  The terminology from product documentation and user interface is preferred over the terminology used by the API documentation.
+
 # Simple Objects
 * Immutable.
 * Not live.
