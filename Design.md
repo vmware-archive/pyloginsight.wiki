@@ -22,3 +22,4 @@
 * Immutable.
 * Live.
 * Only immutable object type that has attributes that are mutable (Collections).
+* The term "server" can change in the future depending on how we want to logically organize the objects.
