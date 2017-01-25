@@ -1,6 +1,8 @@
 # Simple Objects
 * Immutable.
 * Not live.
+* Mostly not explicitly defined.
+* Mostly built-in immutable python classes.
 * Examples: String, Integer, and IP Address.
 
 # Complex Objects
